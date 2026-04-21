@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Cập nhật thông tin</h1>
+<form action="/hunghx.com/students/update" method="post" th:object="${student}">
+    <input type="hidden" th:field="*{id}" readonly>
+    <div>
+        <label>
+            Nhập Tên :
+        </label>
+        <input type="text" th:field="*{name}">
+    </div>
+    <div>
+        <label>
+            Nhập ngày sinh :
+        </label>
+        <input type="date" th:field="*{birthDate}">
+    </div>
+    <div>
+        <label>
+            Nhập email :
+        </label>
+        <input type="email" th:field="*{email}">
+    </div>
+    <div>
+        <label>
+            Nhập số điện thoại :
+        </label>
+        <input type="text" th:field="*{phone}">
+    </div>
+    <div>
+        <label>
+            Nhập giới tính :
+        </label>
+        <select th:field="*{sex}">
+            <option value="MALE">Nam</option>
+            <option value="FEMALE">Nữ</option>
+            <option value="OTHER">Khác</option>
+        </select>
+    </div>
+    <div>
+        <button type="submit">Gửi</button>
+    </div>
+</form>
+</body>
+</html>
